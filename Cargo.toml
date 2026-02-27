@@ -1,0 +1,13 @@
+[package]
+name = "translate-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+serde_json = "1"
+urlencoding = "2"
+dialoguer = "0.11"
+colored = "2"
+figlet-rs = "0.1"
